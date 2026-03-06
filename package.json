@@ -1,6 +1,6 @@
 {
   "name": "trello-mcp-complete",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A complete Model Context Protocol (MCP) server for Trello. Integrates Boards, Lists, Cards, Labels, Checklists, Organizations, Members, Search, and Notifications.",
   "main": "index.js",
   "bin": {
