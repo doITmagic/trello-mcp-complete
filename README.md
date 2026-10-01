@@ -333,5 +333,5 @@ MIT — see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  Built by <a href="https://github.com/doITmagic">doITmagic</a>
+  Built by <a href="https://doitmagic.ro/">DO IT MAGIC SOFTWARE</a> · <a href="https://github.com/doITmagic">GitHub</a>
 </p>
